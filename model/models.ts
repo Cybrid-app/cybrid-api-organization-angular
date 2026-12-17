@@ -1,3 +1,4 @@
+export * from './errorResponseDetails';
 export * from './errorResponse';
 export * from './organizationList';
 export * from './organization';
